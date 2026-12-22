@@ -212,7 +212,7 @@ export default function Header() {
                                   }}
                                 >
                                   <span>{category.name}</span>
-                                  <span className="text-[10px] text-[#4A2C1A]/50 font-mono">
+                                  <span className="text-[11px] text-[#4A2C1A]/50 font-mono">
                                     {category.products.length}
                                   </span>
                                 </button>
@@ -229,7 +229,7 @@ export default function Header() {
                             <h3 className="font-semibold text-[#2A1810] font-display text-base">
                               {productCategories[activeProductCategory]?.name}
                             </h3>
-                            <p className="text-[11px] text-[#4A2C1A]/70">
+                            <p className="text-[12px] text-[#4A2C1A]/70">
                               Handpicked fixtures engineered for elevated interiors.
                             </p>
                           </div>
@@ -275,7 +275,7 @@ export default function Header() {
                                       {product.wattage}
                                     </p>
                                   ) : product.subcategory ? (
-                                    <p className="text-[10px] text-[#C8782A] mb-0.5 font-medium uppercase tracking-wider">
+                                    <p className="text-[11px] text-[#C8782A] mb-0.5 font-medium uppercase tracking-wider">
                                       {product.subcategory}
                                     </p>
                                   ) : null}
@@ -338,7 +338,7 @@ export default function Header() {
                 aria-label="Contact Helpline via WhatsApp"
                 className="btn-3d btn-3d-dark w-7 h-7 sm:w-auto sm:h-auto sm:px-3.5 sm:py-1.5 rounded-full flex items-center justify-center sm:space-x-2 text-xs font-medium cursor-pointer shrink-0"
               >
-                <FiPhone className="text-[11px] sm:text-xs" />
+                <FiPhone className="text-[12px] sm:text-xs" />
                 <span className="hidden sm:inline">Helpline</span>
               </button>
 

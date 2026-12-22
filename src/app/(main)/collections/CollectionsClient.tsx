@@ -93,7 +93,7 @@ interface CategoryImageData {
                       <p className="text-[13px] uppercase tracking-[0.14em] text-[#C8782A] font-medium mb-2">
                         Our Collections
                       </p>
-                      <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.025em] text-[#2A1810] leading-[1.05]">
+                      <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.005em] text-[#2A1810] leading-[1.05]">
                         From the drawing room<br /><em>to the gate.</em>
                       </h1>
                     </div>
@@ -128,7 +128,7 @@ interface CategoryImageData {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/20" />
                 </div>
                 <div className="relative z-10 flex items-start justify-between">
-                  <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                  <span className="text-[12px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
                     Flagship Discipline
                   </span>
                   <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -144,7 +144,7 @@ interface CategoryImageData {
                   </h2>
                   <div className="flex flex-wrap gap-2 mb-4">
                     {["Chandeliers", "Thali Series", "Hanging Lights", "Wall Sconces", "Table Lamps"].map((item) => (
-                      <span key={item} className="text-[11px] font-medium px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
+                      <span key={item} className="text-[12px] font-medium px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
                         {item}
                       </span>
                     ))}
@@ -176,7 +176,7 @@ interface CategoryImageData {
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/20" />
                                   </div>
                                   <div className="relative z-10 flex items-start justify-between">
-                                    <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15 font-medium">
+                                    <span className="text-[12px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15 font-medium">
                                       Indoor Atmosphere
                                     </span>
                                     <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -192,7 +192,7 @@ interface CategoryImageData {
                                     </h2>
                                     <div className="flex flex-wrap gap-1.5 mb-4">
                                       {["Ceiling Lights", "Recessed", "Spotlights", "Linear Pendants", "Downlights"].map((tag) => (
-                                        <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
+                                        <span key={tag} className="text-[12px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
                                           {tag}
                                         </span>
                                       ))}
@@ -226,7 +226,7 @@ interface CategoryImageData {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/20" />
                 </div>
                 <div className="relative z-10 flex items-start justify-between">
-                  <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                  <span className="text-[12px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
                     Weather-Rated IP65
                   </span>
                   <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -242,7 +242,7 @@ interface CategoryImageData {
                   </h2>
                   <div className="flex flex-wrap gap-1.5 mb-3">
                     {["Gate Light LED", "Casting & MS", "Pole Bollards", "Garden Spikes"].map((tag) => (
-                      <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
+                      <span key={tag} className="text-[12px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/15">
                         {tag}
                       </span>
                     ))}
@@ -274,7 +274,7 @@ interface CategoryImageData {
                           <div className="absolute inset-0 bg-gradient-to-t from-[#1A0F0A] via-[#1A0F0A]/70 to-black/30" />
                         </div>
                         <div className="relative z-10 flex items-start justify-between">
-                          <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                          <span className="text-[12px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-[#FFB45E] border border-white/15">
                             High CRI 98+
                           </span>
                           <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -290,7 +290,7 @@ interface CategoryImageData {
                           </h2>
                           <div className="flex flex-wrap gap-1.5 mb-3">
                             {["Down Lights", "Panel Lights", "Spot Lights", "Magnetic Tracks"].map((tag) => (
-                              <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
+                              <span key={tag} className="text-[12px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
                                 {tag}
                               </span>
                             ))}
@@ -324,7 +324,7 @@ interface CategoryImageData {
                           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
                         </div>
                         <div className="relative z-10 flex items-start justify-between">
-                          <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                          <span className="text-[12px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
                             Workspace &amp; Studio
                           </span>
                           <span className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -332,7 +332,7 @@ interface CategoryImageData {
                           </span>
                         </div>
                         <div className="relative z-10">
-                          <p className="text-[11px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
+                          <p className="text-[12px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
                             Professional spaces
                           </p>
                           <h3 className="font-display text-2xl sm:text-3xl font-normal text-white leading-tight mb-2">
@@ -340,7 +340,7 @@ interface CategoryImageData {
                           </h3>
                           <div className="flex flex-wrap gap-1.5 mb-2">
                             {["Office Lights", "Linear Profiles", "Track Lights"].map((tag) => (
-                              <span key={tag} className="text-[10px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
+                              <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
                                 {tag}
                               </span>
                             ))}
@@ -372,7 +372,7 @@ interface CategoryImageData {
                         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
                       </div>
                       <div className="relative z-10 flex items-start justify-between">
-                        <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                        <span className="text-[12px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
                           Light &amp; Air
                         </span>
                         <span className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -380,7 +380,7 @@ interface CategoryImageData {
                         </span>
                       </div>
                       <div className="relative z-10">
-                        <p className="text-[11px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
+                        <p className="text-[12px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
                           Quiet breeze &amp; illumination
                         </p>
                         <h3 className="font-display text-2xl sm:text-3xl font-normal text-white leading-tight mb-2">
@@ -388,7 +388,7 @@ interface CategoryImageData {
                         </h3>
                         <div className="flex flex-wrap gap-1.5 mb-2">
                           {["BLDC Motor", "Dimmable LED", "Remote Control"].map((tag) => (
-                            <span key={tag} className="text-[10px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
+                            <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
                               {tag}
                             </span>
                           ))}
@@ -420,7 +420,7 @@ interface CategoryImageData {
                         <div className="absolute inset-0 bg-gradient-to-t from-[#20130B] via-[#20130B]/80 to-[#20130B]/40" />
                       </div>
                       <div className="relative z-10 flex items-start justify-between">
-                        <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[#FFB45E] border border-white/15">
+                        <span className="text-[12px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-[#FFB45E] border border-white/15">
                           Authorized Lines
                         </span>
                         <span className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
@@ -428,7 +428,7 @@ interface CategoryImageData {
                         </span>
                       </div>
                       <div className="relative z-10">
-                        <p className="text-[11px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
+                        <p className="text-[12px] uppercase tracking-widest font-mono text-[#FFB45E] mb-1 font-medium">
                           Panasonic &amp; GM Modular
                         </p>
                         <h3 className="font-display text-2xl sm:text-3xl font-normal text-white leading-tight mb-2">
@@ -436,7 +436,7 @@ interface CategoryImageData {
                         </h3>
                         <div className="flex flex-wrap gap-1.5 mb-2">
                           {["Panasonic Range", "GM Modular", "Full Warranty"].map((tag) => (
-                            <span key={tag} className="text-[10px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
+                            <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
                               {tag}
                             </span>
                           ))}

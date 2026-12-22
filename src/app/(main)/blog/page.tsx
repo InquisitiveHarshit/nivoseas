@@ -59,7 +59,7 @@ async function BlogListContent({ searchParams }: BlogListPageProps) {
           <p className="text-[13px] uppercase tracking-[0.14em] text-[#C8782A] font-medium mb-3">
             Atelier Lighting Journal
           </p>
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.025em] text-[#2A1810] leading-[1.08]">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.005em] text-[#2A1810] leading-[1.08]">
             Architectural Insights &amp; Design Standards
           </h1>
           <p className="text-sm sm:text-base text-[#4A2C1A]/75 mt-4 leading-relaxed max-w-2xl">
@@ -150,7 +150,7 @@ async function BlogListContent({ searchParams }: BlogListPageProps) {
                     )}
 
                     {blog.category && (
-                      <span className="absolute top-4 left-4 text-[10px] uppercase font-mono tracking-wider font-semibold bg-[#2A1810]/80 text-[#F3EDE4] px-3 py-1 rounded-full backdrop-blur-xs">
+                      <span className="absolute top-4 left-4 text-[11px] uppercase font-mono tracking-wider font-semibold bg-[#2A1810]/80 text-[#F3EDE4] px-3 py-1 rounded-full backdrop-blur-xs">
                         {blog.category}
                       </span>
                     )}
@@ -159,7 +159,7 @@ async function BlogListContent({ searchParams }: BlogListPageProps) {
                   {/* Body card */}
                   <div className="p-7 flex-1 flex flex-col justify-between space-y-4">
                     <div>
-                      <div className="text-[11px] font-mono uppercase tracking-wider text-[#C8782A] mb-2 font-semibold">
+                      <div className="text-[12px] font-mono uppercase tracking-wider text-[#C8782A] mb-2 font-semibold">
                         {dateStr} {blog.author ? `• ${blog.author}` : ""}
                       </div>
 
@@ -186,7 +186,7 @@ async function BlogListContent({ searchParams }: BlogListPageProps) {
                       </Link>
 
                       {blog.tags && blog.tags.length > 0 && (
-                        <span className="text-[10px] text-[#4A2C1A]/50 font-mono">
+                        <span className="text-[11px] text-[#4A2C1A]/50 font-mono">
                           #{blog.tags[0]}
                         </span>
                       )}

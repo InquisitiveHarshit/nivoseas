@@ -55,7 +55,7 @@ export default function AboutPage() {
           <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#C8782A]">
             Rooted in Noida • Crafted for India
           </span>
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.025em] text-[#2A1810] mt-3 leading-[1.08]">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.005em] text-[#2A1810] mt-3 leading-[1.08]">
             We build lighting that turns architecture into feeling.
           </h1>
           <p className="text-base sm:text-lg text-[#4A2C1A]/85 mt-6 leading-relaxed font-normal">
@@ -72,7 +72,7 @@ export default function AboutPage() {
             <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#C8782A]">
               Our Story
             </span>
-            <h2 className="font-display text-2xl sm:text-4xl font-normal tracking-[-0.02em] text-[#2A1810] leading-tight">
+            <h2 className="font-display text-2xl sm:text-4xl font-normal tracking-[-0.005em] text-[#2A1810] leading-tight">
               From our Sector 104 workshop to living rooms across the country.
             </h2>
 
@@ -109,7 +109,7 @@ export default function AboutPage() {
                 className="w-full h-full object-cover [object-position:center_30%]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#2A1810]/80 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
-                <span className="text-[11px] uppercase tracking-widest text-[#FFB45E] font-medium">
+                <span className="text-[12px] uppercase tracking-widest text-[#FFB45E] font-medium">
                   Experience Center • Sector 104 Noida
                 </span>
                 <p className="text-sm font-medium text-white/95 mt-1">
@@ -125,7 +125,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <p className="text-xs font-semibold text-[#2A1810] leading-tight">Authentic Warranty</p>
-                <p className="text-[11px] text-[#4A2C1A]/70">Zero-runaround service</p>
+                <p className="text-[12px] text-[#4A2C1A]/70">Zero-runaround service</p>
               </div>
             </div>
           </div>
@@ -156,7 +156,7 @@ export default function AboutPage() {
           <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#C8782A]">
             The Nivoseas Difference
           </span>
-          <h2 className="font-display text-2xl sm:text-4xl font-normal text-[#2A1810] mt-2 tracking-[-0.02em]">
+          <h2 className="font-display text-2xl sm:text-4xl font-normal text-[#2A1810] mt-2 tracking-[-0.005em]">
             Built with uncompromising standards.
           </h2>
           <p className="text-sm sm:text-base text-[#4A2C1A]/80 mt-3 leading-relaxed">

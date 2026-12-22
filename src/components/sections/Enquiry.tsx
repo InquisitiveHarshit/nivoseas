@@ -12,7 +12,7 @@ export default function Enquiry() {
             <p className="text-[13px] uppercase tracking-[0.12em] text-[#C8782A] font-medium mb-4">
               Get in touch
             </p>
-            <h2 className="font-display text-[clamp(2.2rem,5.5vw,4rem)] font-normal leading-[0.95] tracking-[-0.03em] text-[#F3EDE4] mb-6">
+            <h2 className="font-display text-[clamp(2.2rem,5.5vw,4rem)] font-normal leading-[1.08] tracking-[-0.003em] text-[#F3EDE4] mb-6">
               Every room deserves the right light.<br />
               <em className="text-[#D9B46C]">Let&rsquo;s find yours.</em>
             </h2>
@@ -57,7 +57,7 @@ export default function Enquiry() {
               rel={info.href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="p-6 rounded-[20px] border border-[rgba(42,24,16,0.10)] hover:border-[rgba(42,24,16,0.25)] bg-white transition-all duration-200 group"
             >
-              <p className="text-[11px] uppercase tracking-wider font-medium text-[#C8782A] mb-2">{info.label}</p>
+              <p className="text-[12px] uppercase tracking-wider font-medium text-[#C8782A] mb-2">{info.label}</p>
               <p className="text-[14px] font-normal text-[#2A1810] leading-snug group-hover:text-[#4A2C1A]">{info.value}</p>
             </a>
           ))}

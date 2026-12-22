@@ -57,7 +57,7 @@ export default function Intro() {
             <p className="text-[13px] uppercase tracking-[0.12em] text-[#C8782A] font-medium mb-4">
               Made for Indian homes
             </p>
-            <h2 className="font-display text-[clamp(2rem,5vw,3.5rem)] font-normal leading-[1.0] tracking-[-0.025em] text-[#2A1810] mb-6 max-w-[480px]">
+            <h2 className="font-display text-[clamp(2rem,5vw,3.5rem)] font-normal leading-[1.1] tracking-[-0.005em] text-[#2A1810] mb-6 max-w-[480px]">
               Designed for every room, built for every project.
             </h2>
             <p className="text-[15px] font-normal leading-relaxed text-[#6b5f55] mb-8 max-w-[400px]">

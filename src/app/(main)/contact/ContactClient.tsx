@@ -108,7 +108,7 @@ export default function ContactClient() {
           <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#C8782A]">
             Direct Consultation • Sector 104, Noida
           </span>
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.025em] text-[#2A1810] mt-3 leading-[1.08]">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.005em] text-[#2A1810] mt-3 leading-[1.08]">
             Let&apos;s illuminate your space together.
           </h1>
           <p className="text-base sm:text-lg text-[#4A2C1A]/85 mt-6 leading-relaxed font-normal">
@@ -125,7 +125,7 @@ export default function ContactClient() {
             <div className="w-11 h-11 rounded-2xl bg-[#C8782A]/10 text-[#C8782A] flex items-center justify-center mb-4">
               <FiPhone className="w-5 h-5" />
             </div>
-            <span className="text-[11px] uppercase tracking-wider text-[#C8782A] font-semibold">
+            <span className="text-[12px] uppercase tracking-wider text-[#C8782A] font-semibold">
               Helpline & WhatsApp
             </span>
             <p className="text-base font-semibold text-[#2A1810] mt-1 mb-2">
@@ -150,7 +150,7 @@ export default function ContactClient() {
             <div className="w-11 h-11 rounded-2xl bg-[#C8782A]/10 text-[#C8782A] flex items-center justify-center mb-4">
               <FiMapPin className="w-5 h-5" />
             </div>
-            <span className="text-[11px] uppercase tracking-wider text-[#C8782A] font-semibold">
+            <span className="text-[12px] uppercase tracking-wider text-[#C8782A] font-semibold">
               Experience Center
             </span>
             <p className="text-base font-semibold text-[#2A1810] mt-1 mb-2">
@@ -175,7 +175,7 @@ export default function ContactClient() {
             <div className="w-11 h-11 rounded-2xl bg-[#C8782A]/10 text-[#C8782A] flex items-center justify-center mb-4">
               <FiMail className="w-5 h-5" />
             </div>
-            <span className="text-[11px] uppercase tracking-wider text-[#C8782A] font-semibold">
+            <span className="text-[12px] uppercase tracking-wider text-[#C8782A] font-semibold">
               Email Desk
             </span>
             <p className="text-base font-semibold text-[#2A1810] mt-1 mb-2 break-all">
@@ -197,7 +197,7 @@ export default function ContactClient() {
             <div className="w-11 h-11 rounded-2xl bg-[#C8782A]/10 text-[#C8782A] flex items-center justify-center mb-4">
               <FiClock className="w-5 h-5" />
             </div>
-            <span className="text-[11px] uppercase tracking-wider text-[#C8782A] font-semibold">
+            <span className="text-[12px] uppercase tracking-wider text-[#C8782A] font-semibold">
               Studio Timings
             </span>
             <p className="text-base font-semibold text-[#2A1810] mt-1 mb-2">
@@ -206,7 +206,7 @@ export default function ContactClient() {
             <p className="text-xs text-[#4A2C1A]/70 mb-4">
               Monday through Saturday. Sunday visits available by prior appointment.
             </p>
-            <span className="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full inline-block">
+            <span className="text-[12px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full inline-block">
               ● Open for Walk-ins
             </span>
           </div>
@@ -333,7 +333,7 @@ export default function ContactClient() {
                   <WhatsAppIcon className="w-4 h-4" />
                   <span>Send Inquiry via WhatsApp</span>
                 </button>
-                <p className="text-[11px] text-center text-[#4A2C1A]/60">
+                <p className="text-[12px] text-center text-[#4A2C1A]/60">
                   Instant response • No spam • Direct conversation with our Noida lighting team
                 </p>
               </form>
@@ -343,7 +343,7 @@ export default function ContactClient() {
           {/* Right Info Box (5 Cols) */}
           <div className="lg:col-span-5 space-y-6">
             <div className="rounded-[32px] bg-[#2A1810] text-[#F3EDE4] p-8 sm:p-10 border border-[#C8782A]/30 space-y-5">
-              <span className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#FFB45E]">
+              <span className="text-[12px] uppercase tracking-[0.2em] font-semibold text-[#FFB45E]">
                 Architect & Designer Desk
               </span>
               <h3 className="font-display text-xl sm:text-2xl font-normal leading-snug">

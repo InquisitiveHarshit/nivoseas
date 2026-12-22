@@ -27,7 +27,9 @@ function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
 export default function Catalogue() {
   const router = useRouter();
   const [activeFilter, setActiveFilter] = useState("all");
-  const { products } = useProducts();
+  const { products, loaded } = useProducts();
+  const total = products.length;
+  const totalLabel = `${total} ${total === 1 ? "product" : "products"}`;
 
   const filtered = activeFilter === "all"
     ? products
@@ -57,8 +59,8 @@ export default function Catalogue() {
             <p className="text-[13px] uppercase tracking-[0.12em] text-[#C8782A] font-medium mb-3">
               Full catalogue
             </p>
-            <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.0] tracking-[-0.025em] text-[#2A1810]">
-              150+ products.<br />
+            <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.1] tracking-[-0.005em] text-[#2A1810]">
+              {loaded && total > 0 ? `${totalLabel}.` : "The full catalogue."}<br />
               <em>One enquiry away.</em>
             </h2>
           </div>
@@ -124,7 +126,7 @@ export default function Catalogue() {
                 {/* Info */}
                 <div className="flex flex-col flex-1 p-5">
                   {product.subcategory && (
-                    <span className="text-[10px] uppercase tracking-wider font-medium text-[#C8782A] mb-1.5">
+                    <span className="text-[11px] uppercase tracking-wider font-medium text-[#C8782A] mb-1.5">
                       {product.subcategory}
                     </span>
                   )}
@@ -141,17 +143,17 @@ export default function Catalogue() {
                   {(product.wattage || product.warranty || product.colourTemp) && (
                     <div className="flex flex-wrap gap-1.5 mb-4">
                       {product.wattage && (
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-[rgba(42,24,16,0.06)] text-[#4A2C1A] border border-[rgba(42,24,16,0.08)]">
+                        <span className="text-[11px] px-2 py-0.5 rounded-full bg-[rgba(42,24,16,0.06)] text-[#4A2C1A] border border-[rgba(42,24,16,0.08)]">
                           {product.wattage}
                         </span>
                       )}
                       {product.colourTemp && (
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-[rgba(42,24,16,0.06)] text-[#4A2C1A] border border-[rgba(42,24,16,0.08)]">
+                        <span className="text-[11px] px-2 py-0.5 rounded-full bg-[rgba(42,24,16,0.06)] text-[#4A2C1A] border border-[rgba(42,24,16,0.08)]">
                           {product.colourTemp}
                         </span>
                       )}
                       {product.warranty && (
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-[rgba(200,120,42,0.1)] text-[#C8782A] border border-[rgba(200,120,42,0.2)]">
+                        <span className="text-[11px] px-2 py-0.5 rounded-full bg-[rgba(200,120,42,0.1)] text-[#C8782A] border border-[rgba(200,120,42,0.2)]">
                           {product.warranty}
                         </span>
                       )}
@@ -189,7 +191,7 @@ export default function Catalogue() {
             href="/products"
             className="btn-3d btn-3d-dark px-7 py-3.5 text-sm"
           >
-            Browse Full Catalogue (150+ Products) →
+            Browse Full Catalogue{loaded && total > 0 ? ` (${totalLabel})` : ""} →
           </Link>
           <a
             href="https://wa.me/919990179666?text=Hi%20Nivoseas%2C%20I%20am%20looking%20for%20a%20specific%20lighting%20product.%20Can%20you%20help%3F"

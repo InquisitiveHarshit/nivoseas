@@ -120,7 +120,7 @@ export default function ProductListingClient({ initialProducts }: ProductListing
             <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#C8782A]">
               Architectural & Decorative Portfolio
             </span>
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-normal tracking-[-0.025em] text-[#2A1810] mt-2">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-normal tracking-[-0.005em] text-[#2A1810] mt-2">
               Lighting Catalogue
             </h1>
             <p className="text-sm sm:text-base text-[#4A2C1A]/80 max-w-2xl mt-2 leading-relaxed">
@@ -247,7 +247,7 @@ export default function ProductListingClient({ initialProducts }: ProductListing
           {/* Subcategories (if selected) */}
           {currentCategoryObj && currentCategoryObj.subcategories && currentCategoryObj.subcategories.length > 0 && (
             <div className="flex items-center gap-2 overflow-x-auto py-1 pl-1">
-              <span className="text-[11px] uppercase tracking-wider text-[#4A2C1A]/60 font-semibold shrink-0">
+              <span className="text-[12px] uppercase tracking-wider text-[#4A2C1A]/60 font-semibold shrink-0">
                 Sub-types:
               </span>
               <button
@@ -360,12 +360,12 @@ export default function ProductListingClient({ initialProducts }: ProductListing
                   {/* Badges overlay */}
                   <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
                     {product.subcategory && (
-                      <span className="bg-[#2A1810]/80 backdrop-blur-md text-[#F3EDE4] text-[10px] font-medium tracking-wide uppercase px-2.5 py-1 rounded-full">
+                      <span className="bg-[#2A1810]/80 backdrop-blur-md text-[#F3EDE4] text-[11px] font-medium tracking-wide uppercase px-2.5 py-1 rounded-full">
                         {product.subcategory}
                       </span>
                     )}
                     {product.featured && (
-                      <span className="bg-[#C8782A] text-white text-[10px] font-semibold tracking-wider uppercase px-2.5 py-1 rounded-full">
+                      <span className="bg-[#C8782A] text-white text-[11px] font-semibold tracking-wider uppercase px-2.5 py-1 rounded-full">
                         Featured
                       </span>
                     )}
@@ -373,7 +373,7 @@ export default function ProductListingClient({ initialProducts }: ProductListing
 
                   {product.usage && (
                     <div className="absolute bottom-3 right-3">
-                      <span className="bg-white/90 backdrop-blur-md text-[#2A1810] text-[10px] font-semibold tracking-wide uppercase px-2.5 py-1 rounded-full shadow-sm">
+                      <span className="bg-white/90 backdrop-blur-md text-[#2A1810] text-[11px] font-semibold tracking-wide uppercase px-2.5 py-1 rounded-full shadow-sm">
                         {product.usage === "outdoor" ? "Outdoor Rated" : product.usage === "both" ? "Indoor/Outdoor" : "Indoor"}
                       </span>
                     </div>
@@ -383,7 +383,7 @@ export default function ProductListingClient({ initialProducts }: ProductListing
                 {/* Content body */}
                 <div className="p-5 flex-1 flex flex-col justify-between">
                   <div>
-                    <div className="text-[11px] uppercase tracking-wider text-[#C8782A] font-semibold mb-1">
+                    <div className="text-[12px] uppercase tracking-wider text-[#C8782A] font-semibold mb-1">
                       {(product.categories && product.categories.length > 0
                         ? product.categories
                         : [product.category]
@@ -405,17 +405,17 @@ export default function ProductListingClient({ initialProducts }: ProductListing
                     {/* Specs Pills */}
                     <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-[#2A1810]/5">
                       {product.material && (
-                        <span className="text-[11px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
+                        <span className="text-[12px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
                           {product.material}
                         </span>
                       )}
                       {product.wattage && (
-                        <span className="text-[11px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
+                        <span className="text-[12px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
                           {product.wattage}
                         </span>
                       )}
                       {product.warranty && (
-                        <span className="text-[11px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
+                        <span className="text-[12px] bg-[#F3EDE4] text-[#4A2C1A] px-2.5 py-0.5 rounded-md font-medium">
                           {product.warranty}
                         </span>
                       )}

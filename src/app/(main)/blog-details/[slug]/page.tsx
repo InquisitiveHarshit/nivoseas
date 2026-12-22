@@ -120,7 +120,7 @@ async function BlogDetailContent({ params }: BlogDetailPageProps) {
             </span>
           )}
 
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.025em] text-[#2A1810] leading-[1.08]">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-normal tracking-[-0.005em] text-[#2A1810] leading-[1.08]">
             {blog.title}
           </h1>
 
@@ -223,7 +223,7 @@ async function BlogDetailContent({ params }: BlogDetailPageProps) {
           <aside className="lg:col-span-4 space-y-8">
             {/* Experience Center Callout Card */}
             <div className="p-7 rounded-3xl bg-[#2A1810] text-[#F3EDE4] shadow-xl space-y-4">
-              <span className="text-[11px] uppercase font-mono tracking-widest text-[#D9B46C]">
+              <span className="text-[12px] uppercase font-mono tracking-widest text-[#D9B46C]">
                 Sector 104 &bull; Experience Center
               </span>
               <h4 className="font-display text-xl text-white">
@@ -276,7 +276,7 @@ async function BlogDetailContent({ params }: BlogDetailPageProps) {
                         <h5 className="font-medium text-xs text-[#2A1810] group-hover:text-[#C8782A] transition-colors line-clamp-2 leading-snug">
                           {item.title}
                         </h5>
-                        <span className="text-[10px] font-mono text-[#4A2C1A]/50 mt-1 block">
+                        <span className="text-[11px] font-mono text-[#4A2C1A]/50 mt-1 block">
                           {item.publishedAt
                             ? new Date(item.publishedAt).toLocaleDateString("en-IN", {
                                 month: "short",

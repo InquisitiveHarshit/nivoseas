@@ -126,12 +126,12 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
               {/* Badges */}
               <div className="absolute top-4 left-4 flex flex-wrap gap-2">
                 {product.subcategory && (
-                  <span className="bg-[#2A1810]/85 backdrop-blur-md text-[#F3EDE4] text-[11px] font-semibold uppercase tracking-wider px-3 py-1.5 rounded-full shadow">
+                  <span className="bg-[#2A1810]/85 backdrop-blur-md text-[#F3EDE4] text-[12px] font-semibold uppercase tracking-wider px-3 py-1.5 rounded-full shadow">
                     {product.subcategory}
                   </span>
                 )}
                 {product.featured && (
-                  <span className="bg-[#C8782A] text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full shadow">
+                  <span className="bg-[#C8782A] text-white text-[12px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full shadow">
                     ★ Featured
                   </span>
                 )}
@@ -140,7 +140,7 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
               {/* Photo count pill */}
               {images.length > 1 && (
                 <div className="absolute bottom-4 right-4">
-                  <span className="bg-black/60 backdrop-blur-md text-white text-[11px] font-medium px-3 py-1.5 rounded-full">
+                  <span className="bg-black/60 backdrop-blur-md text-white text-[12px] font-medium px-3 py-1.5 rounded-full">
                     {activeImageIndex + 1} / {images.length}
                   </span>
                 </div>
@@ -184,8 +184,8 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                 <div key={chip.title} className="p-3.5 rounded-2xl bg-white/80 border border-[#2A1810]/8 flex gap-2.5 items-start">
                   <span className="text-lg leading-none mt-0.5">{chip.icon}</span>
                   <div>
-                    <div className="text-[11px] font-semibold uppercase tracking-wider text-[#C8782A]">{chip.title}</div>
-                    <div className="text-[11px] text-[#4A2C1A]/70 mt-0.5 leading-snug">{chip.desc}</div>
+                    <div className="text-[12px] font-semibold uppercase tracking-wider text-[#C8782A]">{chip.title}</div>
+                    <div className="text-[12px] text-[#4A2C1A]/70 mt-0.5 leading-snug">{chip.desc}</div>
                   </div>
                 </div>
               ))}
@@ -226,7 +226,7 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                   Available for Order & Project Supply
                 </div>
                 <div className="text-right">
-                  <span className="text-[10px] uppercase tracking-wider text-[#4A2C1A]/60 block">MOQ</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#4A2C1A]/60 block">MOQ</span>
                   <span className="text-sm font-bold text-[#2A1810]">{product.moq ? `${product.moq} pc` : "1 pc"}</span>
                 </div>
               </div>
@@ -250,7 +250,7 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                   </svg>
                   Call +91 99901 79666
                 </a>
-                <p className="text-[11px] text-center text-[#4A2C1A]/50 pt-1">
+                <p className="text-[12px] text-center text-[#4A2C1A]/50 pt-1">
                   Direct consultation with Nivoseas technical team. Instant quotation & CAD specs.
                 </p>
               </div>
@@ -273,7 +273,7 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
               <div className="rounded-[28px] bg-white border border-[#2A1810]/10 shadow-sm p-6 sm:p-7 space-y-4">
                 <h2 className="text-xs uppercase tracking-[0.15em] font-bold text-[#2A1810] flex items-center justify-between">
                   <span>Key Features</span>
-                  <span className="text-[11px] font-mono text-[#C8782A] normal-case tracking-normal">Engineered for Excellence</span>
+                  <span className="text-[12px] font-mono text-[#C8782A] normal-case tracking-normal">Engineered for Excellence</span>
                 </h2>
                 <ul className="space-y-3">
                   {product.features.map((feat, i) => (
@@ -300,7 +300,7 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                     <h2 className="text-xs uppercase tracking-[0.15em] font-bold text-[#2A1810]">
                       Technical Specifications
                     </h2>
-                    <span className="text-[11px] font-mono text-[#C8782A] font-semibold">
+                    <span className="text-[12px] font-mono text-[#C8782A] font-semibold">
                       SKU: {skuCode}
                     </span>
                   </div>
@@ -480,14 +480,14 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                         }}
                       />
                       {rel.featured && (
-                        <span className="absolute top-2.5 left-2.5 bg-[#C8782A] text-white text-[10px] font-bold px-2 py-0.5 rounded-full">
+                        <span className="absolute top-2.5 left-2.5 bg-[#C8782A] text-white text-[11px] font-bold px-2 py-0.5 rounded-full">
                           ★ Featured
                         </span>
                       )}
                     </div>
                     <div className="p-4 space-y-1">
                       {rel.subcategory && (
-                        <span className="text-[10px] uppercase tracking-wider font-semibold text-[#C8782A]">
+                        <span className="text-[11px] uppercase tracking-wider font-semibold text-[#C8782A]">
                           {rel.subcategory}
                         </span>
                       )}
@@ -495,9 +495,9 @@ export default function ProductDetailView({ product, relatedProducts }: ProductD
                         {rel.name}
                       </h4>
                       {rel.material && (
-                        <p className="text-[11px] text-[#4A2C1A]/60 line-clamp-1">{rel.material}</p>
+                        <p className="text-[12px] text-[#4A2C1A]/60 line-clamp-1">{rel.material}</p>
                       )}
-                      <div className="pt-1 text-[11px] font-semibold text-[#C8782A] group-hover:translate-x-1 transition-transform">
+                      <div className="pt-1 text-[12px] font-semibold text-[#C8782A] group-hover:translate-x-1 transition-transform">
                         View Details →
                       </div>
                     </div>

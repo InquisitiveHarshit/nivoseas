@@ -36,7 +36,7 @@ export default function Collections() {
             <p className="text-[13px] uppercase tracking-[0.12em] text-[#C8782A] font-medium mb-3">
               Our collections
             </p>
-            <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.0] tracking-[-0.025em] text-[#2A1810]">
+            <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.1] tracking-[-0.005em] text-[#2A1810]">
               From the drawing room<br />
               <em>to the gate.</em>
             </h2>
@@ -94,7 +94,7 @@ export default function Collections() {
                 <div className="relative z-10 p-7 pb-0 flex items-start justify-between">
                   {loaded && countFor(cat.id) > 0 ? (
                     <span
-                      className="text-[11px] font-medium uppercase tracking-wider px-3 py-1 rounded-full border backdrop-blur-md"
+                      className="text-[12px] font-medium uppercase tracking-wider px-3 py-1 rounded-full border backdrop-blur-md"
                       style={{
                         color: "#E5C287",
                         borderColor: "rgba(217, 180, 108, 0.35)",
@@ -120,10 +120,10 @@ export default function Collections() {
 
                 {/* Text block — Golden eyebrow, crisp white display heading, golden/warm white tags */}
                 <div className="relative z-10 p-7 pt-4">
-                  <p className="text-[11px] sm:text-[12px] uppercase tracking-[0.14em] text-[#D9B46C] font-mono font-medium mb-1 drop-shadow-sm">
+                  <p className="text-[12px] sm:text-[12px] uppercase tracking-[0.14em] text-[#D9B46C] font-mono font-medium mb-1 drop-shadow-sm">
                     {cat.tagline}
                   </p>
-                  <h3 className="font-display text-[clamp(1.5rem,3vw,2.3rem)] font-normal leading-[1.05] tracking-[-0.02em] text-white mb-3 drop-shadow-md">
+                  <h3 className="font-display text-[clamp(1.5rem,3vw,2.3rem)] font-normal leading-[1.05] tracking-[-0.005em] text-white mb-3 drop-shadow-md">
                     {cat.name}
                   </h3>
                   {cat.subcategories && cat.subcategories.length > 0 && (

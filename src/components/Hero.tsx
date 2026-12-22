@@ -49,7 +49,7 @@ export default function Hero() {
           </p>
 
           {/* Headline — original clean typography with brand champagne gold accent */}
-          <h1 className="text-[clamp(1.85rem,6.2vw,3.375rem)] font-normal leading-[1.1] sm:leading-[1.08] tracking-[-0.02em] sm:tracking-[-1.5px] text-white mb-3 sm:mb-4">
+          <h1 className="text-[clamp(1.85rem,6.2vw,3.375rem)] font-normal leading-[1.1] sm:leading-[1.08] tracking-[-0.005em] sm:tracking-[-1.5px] text-white mb-3 sm:mb-4">
             Illuminate Every Space With{" "}
             <span className="text-[#D9B46C]">Timeless Luxury Lighting.</span>
           </h1>

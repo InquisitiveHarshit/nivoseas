@@ -8,7 +8,7 @@ export default function Brands() {
         <p className="text-[13px] uppercase tracking-[0.12em] text-[#C8782A] font-medium mb-4">
           Brand partnerships
         </p>
-        <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.0] tracking-[-0.025em] text-[#2A1810] mb-14 max-w-[460px]">
+        <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.1] tracking-[-0.005em] text-[#2A1810] mb-14 max-w-[460px]">
           Precision engineered.<br />
           <em>Name you can trust.</em>
         </h2>
@@ -18,7 +18,7 @@ export default function Brands() {
           {/* Panasonic */}
           <div className="relative overflow-hidden rounded-[28px] border border-[rgba(42,24,16,0.10)] bg-white p-10 sm:p-14 flex flex-col justify-between min-h-[280px] group hover:border-[rgba(42,24,16,0.2)] transition-all duration-300">
             <div>
-              <span className="font-display text-[clamp(2.8rem,7vw,5rem)] font-normal leading-none tracking-[-0.04em] text-[#2A1810] block mb-2">
+              <span className="font-display text-[clamp(2.8rem,7vw,5rem)] font-normal leading-none tracking-[-0.003em] text-[#2A1810] block mb-2">
                 Panasonic
               </span>
               <span className="text-[13px] font-normal text-[#6b5f55] uppercase tracking-wider">
@@ -47,7 +47,7 @@ export default function Brands() {
           {/* GM */}
           <div className="relative overflow-hidden rounded-[28px] border border-[rgba(42,24,16,0.10)] bg-[#2A1810] p-10 sm:p-14 flex flex-col justify-between min-h-[280px] group hover:border-[rgba(243,237,228,0.2)] transition-all duration-300">
             <div>
-              <span className="font-display text-[clamp(2.8rem,7vw,5rem)] font-normal leading-none tracking-[-0.04em] text-[#F3EDE4] block mb-2">
+              <span className="font-display text-[clamp(2.8rem,7vw,5rem)] font-normal leading-none tracking-[-0.003em] text-[#F3EDE4] block mb-2">
                 GM
               </span>
               <span className="text-[13px] font-normal text-[rgba(243,237,228,0.5)] uppercase tracking-wider">
