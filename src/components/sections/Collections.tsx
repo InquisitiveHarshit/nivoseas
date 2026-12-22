@@ -103,6 +103,11 @@ export default function Collections() {
                     >
                       {countFor(cat.id)} {countFor(cat.id) === 1 ? "product" : "products"}
                     </span>
+                  ) : !loaded ? (
+                    <span
+                      aria-hidden="true"
+                      className="h-[26px] w-24 rounded-full bg-white/15 animate-pulse"
+                    />
                   ) : (
                     <span aria-hidden="true" />
                   )}
