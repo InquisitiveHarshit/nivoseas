@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import ParallaxImage from "@/components/ui/ParallaxImage";
 import { useProducts } from "@/context/ProductContext";
+import { ProductGridSkeleton } from "@/components/ui/ProductCardSkeleton";
 
 const CATEGORIES_FILTER = [
   { id: "all", label: "All" },
@@ -60,8 +61,7 @@ export default function Catalogue() {
               Full catalogue
             </p>
             <h2 className="font-display text-[clamp(1.9rem,4.5vw,3.2rem)] font-normal leading-[1.1] tracking-[-0.005em] text-[#2A1810]">
-              {loaded && total > 0 ? `${totalLabel}.` : "The full catalogue."}<br />
-              <em>One enquiry away.</em>
+              Our products.
             </h2>
           </div>
 
@@ -83,6 +83,13 @@ export default function Catalogue() {
         </div>
 
         {/* Product Grid — uniform, clean luxury cards */}
+        {!loaded ? (
+          <ProductGridSkeleton count={4} />
+        ) : filtered.length === 0 ? (
+          <p className="py-16 text-center text-[15px] text-[#6b5f55]">
+            No products in this category yet.
+          </p>
+        ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
           {filtered.map((product) => {
             return (
@@ -184,6 +191,7 @@ export default function Catalogue() {
             );
           })}
         </div>
+        )}
 
         {/* Bottom CTA */}
         <div className="mt-12 text-center flex flex-col sm:flex-row items-center justify-center gap-4">

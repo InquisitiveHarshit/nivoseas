@@ -16,9 +16,9 @@
   --color-hairline: rgba(42, 24, 16, 0.10);
 
   /* ── Type Families ── */
-  --font-display: 'Newsreader', Georgia, serif;
-  --font-sans: 'Hanken Grotesk', system-ui, sans-serif;
-  --font-schibsted: 'Hanken Grotesk', sans-serif;
+  --font-display: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+  --font-schibsted: var(--font-hanken), sans-serif;
 
   /* ── Border Radius ── */
   --radius-card: 28px;
@@ -47,7 +47,7 @@
 html {
   background-color: var(--cream);
   color: var(--espresso);
-  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -59,7 +59,7 @@ html {
 body {
   background-color: var(--cream);
   color: var(--espresso);
-  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   overflow-x: hidden;
   font-size: 1rem;
@@ -96,7 +96,7 @@ p, li { text-wrap: pretty; }
 }
 
 .font-schibsted {
-  font-family: 'Hanken Grotesk', sans-serif;
+  font-family: var(--font-hanken), sans-serif;
   font-optical-sizing: auto;
 }
 
@@ -110,7 +110,7 @@ p, li { text-wrap: pretty; }
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
-  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  font-family: var(--font-hanken), system-ui, sans-serif;
   font-weight: 500;
   border-radius: 9999px;
   transition: transform 0.12s cubic-bezier(0.2, 0.8, 0.2, 1),
@@ -433,7 +433,7 @@ p, li { text-wrap: pretty; }
 @keyframes why-glow { from { opacity: 0; transform: scale(0.5); } }
 .why-wrap { position: relative; }
 /* Nothing starts until the block is in view */
-.why-wrap:not([data-in]) .why-lead-cap, .why-wrap:not([data-in]) .why-lead-fig, .why-wrap:not([data-in]) .why-lead-body,
+.why-wrap:not([data-in]) .why-lead-logo, .why-wrap:not([data-in]) .why-lead-body,
 .why-wrap:not([data-in]) .why-cta, .why-wrap:not([data-in]) .why-row,
 .why-wrap:not([data-in]) .why-glow { opacity: 0; }
 .why-wrap:not([data-in]) .why-media { clip-path: inset(50% 0 50% 0); }
@@ -453,13 +453,10 @@ p, li { text-wrap: pretty; }
 [data-in] .why-media img { animation: why-settle 1600ms var(--ease-out) both; }
 .why-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(21, 13, 8, 0.72) 0%, rgba(21, 13, 8, 0.3) 38%, rgba(21, 13, 8, 0) 66%); }
 .why-lead-copy { position: absolute; left: clamp(24px, 3vw, 40px); right: clamp(24px, 3vw, 40px); bottom: clamp(24px, 3vw, 40px); }
-.why-lead-cap { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
-.why-lead-fig { margin-top: 8px; font-size: clamp(4.5rem, 9vw, 8rem); line-height: 1; letter-spacing: 0.006em; color: var(--cream); font-variant-numeric: tabular-nums; }
-.why-years { display: inline-block; }
+.why-lead-logo { display: block; height: clamp(36px, 4.2vw, 52px); width: auto; margin-bottom: 6px; filter: brightness(0) invert(1); }
 .why-lead-body { margin-top: 14px; max-width: 42ch; font-size: 15px; line-height: 1.6; color: rgba(243, 237, 228, 0.8); }
 .why-cta { margin-top: 22px; }
-[data-in] .why-lead-cap { animation: why-rise 600ms var(--ease-out) 700ms both; }
-[data-in] .why-lead-fig { animation: why-rise 700ms var(--ease-out) 780ms both; }
+[data-in] .why-lead-logo { animation: why-rise 600ms var(--ease-out) 700ms both; }
 [data-in] .why-lead-body { animation: why-rise 600ms var(--ease-out) 900ms both; }
 [data-in] .why-cta { animation: why-rise 600ms var(--ease-out) 1020ms both; }
 
@@ -498,4 +495,25 @@ p, li { text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) {
   .why-section *, .why-section *::before, .why-section *::after { animation: none !important; }
   .why-wrap:not([data-in]) * { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+}
+
+/* ── Skeleton shimmer: a soft highlight sweeps across (transform only, GPU-friendly) ── */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #E6DACB;
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+  animation: skeleton-sweep 1.5s ease-in-out infinite;
+}
+@keyframes skeleton-sweep {
+  to { transform: translateX(100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after { animation: none; }
 }

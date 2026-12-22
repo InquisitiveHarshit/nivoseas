@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import mongoose from "mongoose";
 import { connectDB } from "@/lib/mongodb";
 import ProductModel from "@/models/Product";
-import { PRODUCTS as SEED_PRODUCTS } from "@/data/products";
+import { slimImages, parseSlimImageIndex } from "@/lib/product-images";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { addProduct, updateProduct, deleteProduct } from "@/lib/products-store";
 
@@ -16,21 +16,6 @@ function toSlug(name: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-/** ─── Helper: seed DB with static products on first boot ─── */
-async function seedIfEmpty() {
-  const count = await ProductModel.countDocuments();
-  if (count === 0 && SEED_PRODUCTS.length > 0) {
-    const docs = SEED_PRODUCTS.map((p) => ({
-      ...p,
-      sku: (p.sku || p.id).toUpperCase(),
-      slug: p.slug || toSlug(p.name),
-    }));
-    // insertMany with ordered:false so duplicate-key errors are skipped gracefully
-    await ProductModel.insertMany(docs, { ordered: false }).catch(() => { });
-    console.log(`[MongoDB] Seeded ${SEED_PRODUCTS.length} products.`);
-  }
-}
-
 // ─────────────────────────────────────────────
 // GET /api/products
 // ─────────────────────────────────────────────
@@ -40,7 +25,6 @@ export async function GET(request: Request) {
 
   try {
     await connectDB();
-    await seedIfEmpty();
 
     const { searchParams } = new URL(request.url);
     const category = searchParams.get("category");
@@ -71,14 +55,19 @@ export async function GET(request: Request) {
       .lean();
 
     // Normalise _id → id for client compatibility
-    const data = products.map((p) => ({
-      ...p,
-      id: (p.sku as string) || (p._id as object).toString(),
-      _id: undefined,
-      __v: undefined,
-    }));
+    const data = products.map((p) =>
+      slimImages({
+        ...p,
+        id: (p.sku as string) || (p._id as object).toString(),
+        _id: undefined,
+        __v: undefined,
+      } as any)
+    );
 
-    return NextResponse.json({ success: true, data, count: data.length });
+    return NextResponse.json(
+      { success: true, data, count: data.length },
+      { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } }
+    );
   } catch (error: unknown) {
     console.error("[GET /api/products]", error);
     return NextResponse.json(
@@ -231,6 +220,14 @@ export async function PUT(request: Request) {
         if (!updates.categories) {
           updates.categories = [updates.category];
         }
+      }
+
+      // Images the admin form hands back as slim URLs map back to the stored originals
+      if (Array.isArray(updates.images)) {
+        updates.images = updates.images.map((img: string) => {
+          const idx = parseSlimImageIndex(img);
+          return idx !== null && existing.images?.[idx] ? existing.images[idx] : img;
+        });
       }
 
       // 3. Update using the verified MongoDB ObjectId

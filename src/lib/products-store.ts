@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { Product, ProductCategory, PRODUCTS as INITIAL_PRODUCTS } from "@/data/products";
+import { slimImages } from "@/lib/product-images";
 
 const DATA_FILE = path.join(process.cwd(), "src", "data", "products.json");
 
@@ -49,19 +50,20 @@ export async function getDbProducts(): Promise<Product[]> {
     const ProductModel = (await import("@/models/Product")).default;
     await connectDB();
     const docs = await ProductModel.find({}).sort({ featured: -1, createdAt: -1 }).lean();
-    if (docs && docs.length > 0) {
-      return docs.map((p) => ({
+    return docs.map((p) =>
+      slimImages({
         ...p,
         id: (p.sku as string) || (p._id as object).toString(),
         sku: (p.sku as string) || (p._id as object).toString(),
         _id: undefined,
         __v: undefined,
-      })) as unknown as Product[];
-    }
+      } as unknown as Product)
+    );
   } catch (err) {
-    console.warn("MongoDB fetch in getDbProducts failed, using local store:", err);
+    // No placeholder/default products: if the DB is unreachable, show none.
+    console.warn("MongoDB fetch in getDbProducts failed:", err);
+    return [];
   }
-  return getAllProducts();
 }
 
 export function getProductBySlug(slug: string): Product | undefined {
@@ -92,18 +94,18 @@ export async function getDbProductBySlug(slug: string): Promise<Product | undefi
       ],
     }).lean();
     if (doc) {
-      return {
+      return slimImages({
         ...doc,
         id: (doc.sku as string) || (doc._id as object).toString(),
         sku: (doc.sku as string) || (doc._id as object).toString(),
         _id: undefined,
         __v: undefined,
-      } as unknown as Product;
+      } as unknown as Product);
     }
   } catch (err) {
-    console.warn("MongoDB fetch in getDbProductBySlug failed, using local store:", err);
+    console.warn("MongoDB fetch in getDbProductBySlug failed:", err);
   }
-  return getProductBySlug(slug);
+  return undefined;
 }
 
 export function getProductsByCategory(category: ProductCategory): Product[] {

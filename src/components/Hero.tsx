@@ -17,6 +17,8 @@ export default function Hero() {
           <img
             src="/bannerbg.webp"
             alt="Nivoseas Lighting — Sector 104, Noida"
+            fetchPriority="high"
+            decoding="async"
             className="w-full h-full object-cover object-center sm:object-[50%_35%] brightness-[1.12] contrast-[1.05] saturate-[1.10]"
           />
         </picture>

@@ -1,60 +1,53 @@
 "use client";
 
 import React, { createContext, useContext, useState, useEffect } from "react";
-import { Product, PRODUCTS as DEFAULT_PRODUCTS } from "@/data/products";
+import type { Product } from "@/data/products";
 
 interface ProductContextType {
   products: Product[];
   loading: boolean;
+  /** true once the first fetch has finished (successfully or not) */
   loaded: boolean;
   refreshProducts: () => Promise<void>;
 }
 
+// No placeholder/default products: the list is empty until the database answers.
 const ProductContext = createContext<ProductContextType>({
-  products: DEFAULT_PRODUCTS,
+  products: [],
   loading: false,
   loaded: false,
   refreshProducts: async () => {},
 });
 
-// Module-level deduplication: guarantees only ONE in-flight fetch and in-memory cache
+// Module-level deduplication: guarantees only ONE in-flight fetch and an in-memory cache
 let cachedProducts: Product[] | null = null;
 let inflightPromise: Promise<Product[]> | null = null;
 
 export async function fetchProductsOnce(): Promise<Product[]> {
-  if (cachedProducts && cachedProducts.length > 0) {
-    return cachedProducts;
-  }
-  if (inflightPromise) {
-    return inflightPromise;
-  }
+  if (cachedProducts) return cachedProducts;
+  if (inflightPromise) return inflightPromise;
 
   inflightPromise = (async () => {
     try {
       const res = await fetch("/api/products");
       const json = await res.json();
-      if (json.success && Array.isArray(json.data) && json.data.length > 0) {
+      if (json.success && Array.isArray(json.data)) {
         cachedProducts = json.data;
-        return json.data;
+        return json.data as Product[];
       }
     } catch (err) {
       console.warn("Failed to fetch products:", err);
     } finally {
       inflightPromise = null;
     }
-    return cachedProducts || DEFAULT_PRODUCTS;
+    return [];
   })();
 
   return inflightPromise;
 }
 
-export function ProductsProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  // Always initialize with DEFAULT_PRODUCTS so server SSR and client initial hydration match 100%
-  const [products, setProducts] = useState<Product[]>(DEFAULT_PRODUCTS);
+export function ProductsProvider({ children }: { children: React.ReactNode }) {
+  const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
@@ -64,9 +57,7 @@ export function ProductsProvider({
 
     fetchProductsOnce()
       .then((data) => {
-        if (isMounted && data && data.length > 0) {
-          setProducts(data);
-        }
+        if (isMounted) setProducts(data);
       })
       .finally(() => {
         if (isMounted) {
@@ -86,6 +77,7 @@ export function ProductsProvider({
     const data = await fetchProductsOnce();
     setProducts(data);
     setLoading(false);
+    setLoaded(true);
   };
 
   return (

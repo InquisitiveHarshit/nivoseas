@@ -61,7 +61,7 @@ export default function Intro() {
               Designed for every room, built for every project.
             </h2>
             <p className="text-[15px] font-normal leading-relaxed text-[#6b5f55] mb-8 max-w-[400px]">
-              We specialize in modern, elegant and functional lighting — from drawing-room chandeliers to gate lights and architectural LED. Energy-efficient, made in India, with a 2-year warranty on most products.
+              We specialize in modern, elegant and functional lighting — from drawing-room chandeliers to gate lights and architectural LED. Energy-efficient, made in India, with 2 years of repair support.
             </p>
             <Link
               href="#catalogue"
@@ -102,7 +102,7 @@ export default function Intro() {
         >
           <CounterStat value="[18]" suffix="+" label="Years of craft" />
           <CounterStat value="150" suffix="+" label="Products" />
-          <CounterStat value="2" suffix=" yr" label="Warranty" />
+          <CounterStat value="2" suffix=" yr" label="Repair support" />
           <CounterStat value="1" label="Minimum order" />
         </div>
 

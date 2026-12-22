@@ -152,7 +152,7 @@ export default function Footer() {
           <div className="flex items-center gap-6">
             <span>Minimum order: 1 piece</span>
             <span>Made in India</span>
-            <span>2-Year Warranty</span>
+            <span>2-Year Repair Support</span>
           </div>
         </div>
       </div>

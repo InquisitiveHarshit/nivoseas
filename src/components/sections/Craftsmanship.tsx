@@ -27,9 +27,9 @@ const STEPS = [
   {
     number: "04",
     fig: "2 yr",
-    caption: "Warranty on most products",
-    title: "2-Year Warranty",
-    body: "Most products carry a 2-year warranty. We stand behind what we sell — and we're a WhatsApp message away.",
+    caption: "Repair support",
+    title: "2-Year Repair Support",
+    body: "Every fixture comes with 2 years of repair support. We stand behind what we sell — and we're a WhatsApp message away.",
   },
 ] as const;
 
@@ -39,7 +39,6 @@ function WhyPlate() {
   const rest = STEPS.slice(0, 3);
   const ref = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
-  const [years, setYears] = useState(0);
 
   // Start everything when the block scrolls into view (once).
   useEffect(() => {
@@ -89,24 +88,6 @@ function WhyPlate() {
     };
   }, []);
 
-  // Count the warranty up to 2 once the lamp comes on.
-  useEffect(() => {
-    if (!inView) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setYears(2);
-      return;
-    }
-    let raf = 0;
-    const start = performance.now() + 500;
-    const tick = (now: number) => {
-      const t = Math.min(Math.max((now - start) / 900, 0), 1);
-      setYears(Math.round(2 * (1 - Math.pow(1 - t, 3))));
-      if (t < 1) raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [inView]);
-
   return (
     <div className="why-wrap" ref={ref} data-in={inView || undefined}>
       <div ref={glowRef} className="why-glow" aria-hidden="true" />
@@ -121,18 +102,22 @@ function WhyPlate() {
           </div>
           <div className="why-shade" aria-hidden="true" />
           <div className="why-lead-copy">
-            <p className="why-lead-cap">{lead.caption}</p>
-            <p className="why-lead-fig font-display">
-              <span className="why-years">{years}</span> yr
-            </p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="why-lead-logo"
+              src="/logo-black.svg"
+              alt="Nivoseas Lighting"
+              width={220}
+              height={56}
+            />
             <p className="why-lead-body">{lead.body}</p>
             <a
               className="why-cta btn-3d btn-3d-amber text-[13px] font-medium px-5 py-2.5"
-              href="https://wa.me/919990179666?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20the%202-year%20warranty."
+              href="https://wa.me/919990179666?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20the%202-year%20repair%20support."
               target="_blank"
               rel="noopener noreferrer"
             >
-              Ask about the warranty →
+              Ask about repair support →
             </a>
           </div>
         </article>

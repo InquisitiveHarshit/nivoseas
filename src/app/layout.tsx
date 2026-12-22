@@ -1,5 +1,20 @@
 import type { Metadata, Viewport } from "next";
+import { Newsreader, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
+
+// Self-hosted by next/font: no render-blocking request to Google, no layout shift from font swap.
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+  display: "swap",
+  variable: "--font-newsreader",
+});
+const hanken = Hanken_Grotesk({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-hanken",
+});
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -38,19 +53,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="h-full" data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="en" className={`h-full ${newsreader.variable} ${hanken.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-  {/* Google Fonts: Newsreader (display) + Hanken Grotesk (body) */ }
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..700;1,400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..800;1,6..72,300..800&display=swap"
-          rel="stylesheet"
-        />
   {/* LocalBusiness JSON-LD */ }
   <script
     type="application/ld+json"

@@ -10,7 +10,7 @@ import {
   FiX,
   FiPhone,
 } from "react-icons/fi";
-import { PRODUCTS, Product } from "@/data/products";
+import type { Product } from "@/data/products";
 import { useProducts } from "@/context/ProductContext";
 
 export default function Header() {

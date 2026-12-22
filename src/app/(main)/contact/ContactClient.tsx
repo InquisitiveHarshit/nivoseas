@@ -39,9 +39,9 @@ const FAQS = [
       "We ship pan-India with specialized multi-layer foam packing, individually nested crystal elements, and reinforced outer wooden crates. We guarantee safe arrival with complete transit insurance.",
   },
   {
-    question: "What is your warranty policy?",
+    question: "What repair support do you offer?",
     answer:
-      "All Nivoseas luminaires come with an authentic 2-Year Direct Warranty. This covers LED drivers, internal diodes, colour-tuning circuitry, and electroplated metal finishes against premature tarnishing.",
+      "Every Nivoseas luminaire comes with 2 years of repair support. If something stops working, message us on WhatsApp and our Noida team will help you get it repaired.",
   },
   {
     question: "Do you collaborate with architects and interior designers?",

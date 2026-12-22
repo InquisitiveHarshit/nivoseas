@@ -435,7 +435,7 @@ interface CategoryImageData {
                           Official Brands
                         </h3>
                         <div className="flex flex-wrap gap-1.5 mb-2">
-                          {["Panasonic Range", "GM Modular", "Full Warranty"].map((tag) => (
+                          {["Panasonic Range", "GM Modular", "Repair Support"].map((tag) => (
                             <span key={tag} className="text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white border border-white/10">
                               {tag}
                             </span>

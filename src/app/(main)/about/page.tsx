@@ -5,7 +5,7 @@ import { FiArrowRight, FiCheckCircle, FiMapPin, FiShield, FiSliders, FiSun } fro
 export const metadata: Metadata = {
   title: "About Us | Nivoseas Lighting LLP — Craftsmanship & Architectural Illumination",
   description:
-    "Learn about Nivoseas Lighting LLP. Based in Sector 104, Noida, we design and craft architectural chandeliers, outdoor gate fixtures, and commercial LED luminaires with a 2-year warranty.",
+    "Learn about Nivoseas Lighting LLP. Based in Sector 104, Noida, we design and craft architectural chandeliers, outdoor gate fixtures, and commercial LED luminaires with 2 years of repair support.",
 };
 
 const PILLARS = [
@@ -21,8 +21,8 @@ const PILLARS = [
   },
   {
     icon: FiShield,
-    title: "2-Year Authentic Warranty",
-    desc: "Built with precision-grade metals, optical K9 crystal, and surge-protected LED drivers. We back every luminaire with a direct 24-month warranty and genuine replacement support from our Noida atelier.",
+    title: "2-Year Repair Support",
+    desc: "Built with precision-grade metals, optical K9 crystal, and surge-protected LED drivers. Every luminaire comes with 24 months of repair support from our Noida atelier.",
   },
   {
     icon: FiCheckCircle,
@@ -34,7 +34,7 @@ const PILLARS = [
 const STATS = [
   { value: "150+", label: "Handcrafted Luminaires" },
   { value: "2,000+", label: "NCR Homes & Spaces Illuminated" },
-  { value: "2 Years", label: "Authentic Full Warranty" },
+  { value: "2 Years", label: "Repair Support" },
   { value: "1 pc", label: "Minimum Order Quantity" },
 ];
 
@@ -124,7 +124,7 @@ export default function AboutPage() {
                 2Y
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#2A1810] leading-tight">Authentic Warranty</p>
+                <p className="text-xs font-semibold text-[#2A1810] leading-tight">Repair Support</p>
                 <p className="text-[12px] text-[#4A2C1A]/70">Zero-runaround service</p>
               </div>
             </div>
