@@ -6,12 +6,14 @@ import { Product, PRODUCTS as DEFAULT_PRODUCTS } from "@/data/products";
 interface ProductContextType {
   products: Product[];
   loading: boolean;
+  loaded: boolean;
   refreshProducts: () => Promise<void>;
 }
 
 const ProductContext = createContext<ProductContextType>({
   products: DEFAULT_PRODUCTS,
   loading: false,
+  loaded: false,
   refreshProducts: async () => {},
 });
 
@@ -54,6 +56,7 @@ export function ProductsProvider({
   // Always initialize with DEFAULT_PRODUCTS so server SSR and client initial hydration match 100%
   const [products, setProducts] = useState<Product[]>(DEFAULT_PRODUCTS);
   const [loading, setLoading] = useState(false);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     let isMounted = true;
@@ -66,7 +69,10 @@ export function ProductsProvider({
         }
       })
       .finally(() => {
-        if (isMounted) setLoading(false);
+        if (isMounted) {
+          setLoading(false);
+          setLoaded(true);
+        }
       });
 
     return () => {
@@ -83,7 +89,7 @@ export function ProductsProvider({
   };
 
   return (
-    <ProductContext.Provider value={{ products, loading, refreshProducts }}>
+    <ProductContext.Provider value={{ products, loading, loaded, refreshProducts }}>
       {children}
     </ProductContext.Provider>
   );

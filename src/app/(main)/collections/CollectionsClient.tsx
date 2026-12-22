@@ -129,7 +129,7 @@ interface CategoryImageData {
                 </div>
                 <div className="relative z-10 flex items-start justify-between">
                   <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
-                    97+ Models • Flagship Discipline
+                    Flagship Discipline
                   </span>
                   <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
                     <FiArrowRight className="w-4 h-4" />
@@ -227,7 +227,7 @@ interface CategoryImageData {
                 </div>
                 <div className="relative z-10 flex items-start justify-between">
                   <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
-                    Weather-Rated IP65 • 27+ Models
+                    Weather-Rated IP65
                   </span>
                   <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
                     <FiArrowRight className="w-4 h-4" />
@@ -275,7 +275,7 @@ interface CategoryImageData {
                         </div>
                         <div className="relative z-10 flex items-start justify-between">
                           <span className="text-[11px] font-mono uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-[#FFB45E] border border-white/15">
-                            51+ Models • High CRI 98+
+                            High CRI 98+
                           </span>
                           <span className="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
                             <FiArrowRight className="w-4 h-4" />
@@ -373,7 +373,7 @@ interface CategoryImageData {
                       </div>
                       <div className="relative z-10 flex items-start justify-between">
                         <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-[#FFB45E] border border-white/15">
-                          Light &amp; Air • 12+ Models
+                          Light &amp; Air
                         </span>
                         <span className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
                           <FiArrowRight className="w-3.5 h-3.5" />

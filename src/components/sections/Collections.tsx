@@ -3,6 +3,7 @@
 import { CATEGORIES } from "@/data/categories";
 import Link from "next/link";
 import Image from "next/image";
+import { useProducts } from "@/context/ProductContext";
 
 const ACCENT_COLORS: Record<string, string> = {
   decorative: "#C8782A",
@@ -12,6 +13,16 @@ const ACCENT_COLORS: Record<string, string> = {
 };
 
 export default function Collections() {
+  const { products, loaded } = useProducts();
+
+  // Real per-category counts from the DB-backed product list
+  const countFor = (slug: string) =>
+    products.filter((p) =>
+      p.categories && p.categories.length > 0
+        ? p.categories.includes(slug as any)
+        : p.category === slug
+    ).length;
+
   return (
     <section
       id="collections"
@@ -81,16 +92,20 @@ export default function Collections() {
 
                 {/* Product count pill & Arrow button */}
                 <div className="relative z-10 p-7 pb-0 flex items-start justify-between">
-                  <span
-                    className="text-[11px] font-medium uppercase tracking-wider px-3 py-1 rounded-full border backdrop-blur-md"
-                    style={{
-                      color: "#E5C287",
-                      borderColor: "rgba(217, 180, 108, 0.35)",
-                      background: "rgba(21, 13, 8, 0.65)",
-                    }}
-                  >
-                    {cat.productCount}+ products
-                  </span>
+                  {loaded && countFor(cat.id) > 0 ? (
+                    <span
+                      className="text-[11px] font-medium uppercase tracking-wider px-3 py-1 rounded-full border backdrop-blur-md"
+                      style={{
+                        color: "#E5C287",
+                        borderColor: "rgba(217, 180, 108, 0.35)",
+                        background: "rgba(21, 13, 8, 0.65)",
+                      }}
+                    >
+                      {countFor(cat.id)} {countFor(cat.id) === 1 ? "product" : "products"}
+                    </span>
+                  ) : (
+                    <span aria-hidden="true" />
+                  )}
                   <span className="w-9 h-9 rounded-full border border-white/20 bg-black/30 backdrop-blur-md flex items-center justify-center group-hover:border-[#D9B46C] group-hover:bg-[#C8782A] group-hover:rotate-45 transition-all duration-300">
                     <svg viewBox="0 0 12 12" fill="none" stroke="#F3EDE4" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3" aria-hidden="true">
                       <path d="M2 10 L10 2 M4 2 L10 2 L10 8" />
