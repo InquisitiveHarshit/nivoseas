@@ -26,6 +26,10 @@ export function getCldImageUrl(
 ): string {
   if (!CLOUD_NAME) return src; // Fallback: no Cloudinary config
 
+  // Inline/local images can't be transformed by Cloudinary — use as-is.
+  // (data: URIs from admin uploads, blob: previews, and local /public paths)
+  if (!src || /^(data:|blob:|\/)/.test(src)) return src;
+
   const {
     width,
     height,
